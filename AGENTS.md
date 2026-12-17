@@ -25,6 +25,7 @@ justified.
   - [Test results (shared)](#test-results-shared)
 - [Source file headers (shared)](#source-file-headers-shared)
 - [State and phase discipline](#state-and-phase-discipline)
+- ["Put it in the TDL" (shared)](#put-it-in-the-tdl-shared)
 - [Reference policy (shared)](#reference-policy-shared)
 - [Semantic tools (shared)](#semantic-tools-shared)
 - [Skills (shared)](#skills-shared)
@@ -219,6 +220,22 @@ Infer it from the user's instruction, current changes, active proposal, and rece
 - Never silently weaken a scenario to make an implementation pass.
 - Never move a candidate specification into `docs/features/` before Finalize.
 - Never publish, tag, or bump a release version without explicit release intent.
+
+## "Put it in the TDL" (shared)
+
+When the owner says "put it in the TDL" (or equivalent: remember this,
+note it for later, don't handle it now), record the item immediately
+in the durable file matching its nature — the point of the request is
+not to forget it, so recording is not deferred to Finalize:
+
+- defect, debt, design risk, quality issue -> `docs/dev/concerns.md`,
+  with a priority justified by severity (P1/P2/P3);
+- intentional future development -> `docs/roadmap.md`;
+- a formulated candidate change -> `docs/proposed/`.
+
+Confirm to the owner where the item was recorded. When the nature is
+ambiguous, ask rather than guess. This rule authorizes writing to
+these index files on the owner's explicit request.
 
 ## Reference policy (shared)
 
